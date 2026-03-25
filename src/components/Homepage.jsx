@@ -53,7 +53,7 @@ const Homepage = () => {
             <h3 className="text-[28px] leading-[130%] my-[30px] font-semibold text-[#050505]">
               My Students
             </h3>
-          <div className="grid grid-cols-1 gap-[16px] xl:grid-cols-2 2xl:grid-cols-3">
+          <div className="grid gap-[16px] max-[1260px]:grid-cols-1 max-[1800px]:grid-cols-2 grid-cols-3 ">
             {studentCards.map((student) => (
               <div
                 key={student.id}

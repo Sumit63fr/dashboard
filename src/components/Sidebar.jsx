@@ -24,6 +24,11 @@ const Sidebar = () => {
       <div>
         <div className="mb-[34px] hidden lg:block">
           <Icons icon="logo" className="h-auto w-[152px]" />
+
+        </div>
+        <div className="mb-[34px] lg:hidden block">
+          <Icons icon="logo1" className="h-auto w-[152px]" />
+
         </div>
 
         <nav className="flex flex-col gap-[14px]">
